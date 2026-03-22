@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ICT CodeJam — Marwadi University × GFG</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Animated grid background -->
+  <div class="grid-bg"></div>
+  <canvas id="matrix" class="matrix-canvas"></canvas>
+
+  <main class="container">
+
+    <!-- Header -->
+    <header class="header">
+      <div class="badge-row">
+        <span class="badge">MARWADI UNIVERSITY · ICT</span>
+        <span class="badge badge--gfg">× GFG</span>
+      </div>
+      <h1 class="title">
+        <span class="title__ict">ICT</span>
+        <span class="title__code">CODE</span><span class="title__jam">JAM</span>
+      </h1>
+      <p class="subtitle">
+        <span class="typing" id="typed"></span><span class="cursor">|</span>
+      </p>
+      <div class="meta-row">
+        <span class="meta-pill">⚡ Round 1</span>
+        <span class="meta-pill">🏫 Marwadi University</span>
+        <span class="meta-pill">💻 GeeksForGeeks</span>
+      </div>
+    </header>
+
+    <!-- Contest Cards -->
+    <section class="cards">
+
+      <div class="card" data-sem="2">
+        <div class="card__glow"></div>
+        <div class="card__top">
+          <span class="card__sem-label">Semester</span>
+          <span class="card__sem-num">02</span>
+        </div>
+        <div class="card__body">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M8 9l3 3-3 3M13 15h3M3 6a2 2 0 012-2h14a2 2 0 012 2v12a2 2 0 01-2 2H5a2 2 0 01-2-2V6z"/>
+            </svg>
+          </div>
+          <h2 class="card__title">ICT CodeJam<br/><strong>Semester 2</strong></h2>
+          <p class="card__desc">Kickstart your competitive coding journey. Built for first-year programmers ready to make their mark.</p>
+          <div class="card__tags">
+            <span>Beginner Friendly</span>
+            <span>Round 1</span>
+          </div>
+        </div>
+        <a
+          href="https://practice.geeksforgeeks.org/contest/ict-codejam-semester-2-round-1"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="card__btn"
+        >
+          <span>Register Now</span>
+          <svg viewBox="0 0 20 20" fill="currentColor">
+            <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="card card--featured" data-sem="4">
+        <div class="card__glow"></div>
+        <div class="card__ribbon">🔥 HOT</div>
+        <div class="card__top">
+          <span class="card__sem-label">Semester</span>
+          <span class="card__sem-num">04</span>
+        </div>
+        <div class="card__body">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/>
+            </svg>
+          </div>
+          <h2 class="card__title">ICT CodeJam<br/><strong>Semester 4</strong></h2>
+          <p class="card__desc">Level up with data structures and algorithms. Challenge yourself against the best in your batch.</p>
+          <div class="card__tags">
+            <span>Intermediate</span>
+            <span>Round 1</span>
+          </div>
+        </div>
+        <a
+          href="https://practice.geeksforgeeks.org/contest/ict-codejam-semester-4-round-1-4819"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="card__btn"
+        >
+          <span>Register Now</span>
+          <svg viewBox="0 0 20 20" fill="currentColor">
+            <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="card" data-sem="6">
+        <div class="card__glow"></div>
+        <div class="card__top">
+          <span class="card__sem-label">Semester</span>
+          <span class="card__sem-num">06</span>
+        </div>
+        <div class="card__body">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M13 10V3L4 14h7v7l9-11h-7z"/>
+            </svg>
+          </div>
+          <h2 class="card__title">ICT CodeJam<br/><strong>Semester 6</strong></h2>
+          <p class="card__desc">The elite arena. Tackle complex problems and compete for the top spot among senior coders.</p>
+          <div class="card__tags">
+            <span>Advanced</span>
+            <span>Round 1</span>
+          </div>
+        </div>
+        <a
+          href="https://practice.geeksforgeeks.org/contest/ict-codejam-semester-6-round-1"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="card__btn"
+        >
+          <span>Register Now</span>
+          <svg viewBox="0 0 20 20" fill="currentColor">
+            <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
+          </svg>
+        </a>
+      </div>
+
+    </section>
+
+    <!-- Code snippet decoration -->
+    <div class="code-block">
+      <div class="code-block__dots">
+        <span></span><span></span><span></span>
+      </div>
+      <pre class="code-block__pre"><code><span class="c-keyword">if</span> <span class="c-paren">(</span>you<span class="c-dot">.</span><span class="c-fn">canCode</span><span class="c-paren">())</span> <span class="c-paren">{</span>
+  <span class="c-fn">register</span><span class="c-paren">(</span><span class="c-str">"ICT CodeJam"</span><span class="c-paren">)</span><span class="c-dot">;</span>
+  <span class="c-fn">compete</span><span class="c-paren">()</span><span class="c-dot">;</span>
+  <span class="c-fn">win</span><span class="c-paren">()</span><span class="c-dot">;</span>
+<span class="c-paren">}</span> <span class="c-keyword">else</span> <span class="c-paren">{</span>
+  you<span class="c-dot">.</span><span class="c-fn">learn</span><span class="c-paren">()</span><span class="c-dot">;</span>  <span class="c-comment">// still register!</span>
+<span class="c-paren">}</span></code></pre>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>A collaboration between <strong>ICT — Marwadi University</strong> and <strong>GeeksForGeeks</strong></p>
+      <p class="footer__sub">Powered by curiosity, caffeine &amp; competitive spirit ☕</p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
